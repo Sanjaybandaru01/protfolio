@@ -57,6 +57,17 @@ export default function Contact() {
     }
   };
 
+  const web3FormsKey = import.meta.env.VITE_WEB3FORMS_KEY?.trim();
+
+  const openMailClientFallback = (senderName, senderEmail, messageSubject, messageBody) => {
+    const mailtoUrl = `mailto:${profile.email}?subject=${encodeURIComponent(
+      `${messageSubject} — from ${senderName}`
+    )}&body=${encodeURIComponent(
+      `${messageBody}\n\nFrom: ${senderName} (${senderEmail})`
+    )}`;
+    window.location.href = mailtoUrl;
+  };
+
   const handleSubmit = async (e) => {
     e.preventDefault();
     if (sending) return;
@@ -72,7 +83,6 @@ export default function Contact() {
     }
 
     setErrors({});
-    setSending(true);
     setStatus({ type: '', text: '' });
 
     const senderName = form.fullName.trim();
@@ -80,32 +90,41 @@ export default function Contact() {
     const messageSubject = form.subject.trim();
     const messageBody = form.message.trim();
 
+    if (!web3FormsKey) {
+      openMailClientFallback(senderName, senderEmail, messageSubject, messageBody);
+      setStatus({
+        type: 'success',
+        text: 'Your email app has been opened with a prefilled draft — click Send there to deliver it.',
+      });
+      setForm(initialForm);
+      return;
+    }
+
+    setSending(true);
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), 12000);
+
     try {
-      const response = await fetch(
-        `https://formsubmit.co/ajax/${encodeURIComponent(profile.email)}`,
-        {
-          method: 'POST',
-          headers: {
-            'Content-Type': 'application/json',
-            Accept: 'application/json',
-          },
-          body: JSON.stringify({
-            name: senderName,
-            email: senderEmail,
-            subject: messageSubject,
-            message: messageBody,
-            _subject: `Portfolio Message: ${messageSubject} — from ${senderName}`,
-            _replyto: senderEmail,
-            _template: 'table',
-          }),
-        }
-      );
+      const response = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        signal: controller.signal,
+        body: JSON.stringify({
+          access_key: web3FormsKey,
+          name: senderName,
+          email: senderEmail,
+          subject: `Portfolio Message: ${messageSubject} — from ${senderName}`,
+          message: messageBody,
+          from_name: senderName,
+          botcheck: false,
+        }),
+      });
 
       const data = await response.json().catch(() => ({}));
-      const isOk =
-        response.ok && (data.success === true || data.success === 'true');
-
-      if (!isOk) {
+      if (!response.ok || !data.success) {
         throw new Error(data.message || 'Unable to send message right now.');
       }
 
@@ -120,6 +139,7 @@ export default function Contact() {
         text: `Could not send automatically right now. Please email ${profile.email} directly.`,
       });
     } finally {
+      clearTimeout(timeoutId);
       setSending(false);
     }
   };
