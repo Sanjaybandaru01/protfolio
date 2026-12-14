@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" fill="none">
+  <defs>
+    <radialGradient id="cyanGlow" cx="62%" cy="35%" r="72%">
+      <stop offset="0%" stop-color="#19C2D8" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#0B242B"/>
+      <stop offset="100%" stop-color="#07090B"/>
+    </radialGradient>
+    <radialGradient id="limeGlow" cx="25%" cy="85%" r="60%">
+      <stop offset="0%" stop-color="#C6FF24" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#07090B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rimLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7AF0FF" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#C6FF24" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#04151A" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="400" height="500" fill="url(#cyanGlow)"/>
+  <rect width="400" height="500" fill="url(#limeGlow)"/>
+  <rect width="400" height="500" fill="url(#grid)"/>
+
+  <!-- Top editorial header bar -->
+  <rect x="20" y="20" width="360" height="34" rx="8" fill="#0A0C0E" fill-opacity="0.8" stroke="#1F292D"/>
+  <circle cx="38" cy="37" r="4" fill="#C6FF24"/>
+  <circle cx="52" cy="37" r="4" fill="#19C2D8"/>
+  <circle cx="66" cy="37" r="4" fill="#FDB92E"/>
+  <text x="84" y="41" font-family="monospace" font-size="10" fill="#8A8A85">BS // AI &amp; ML · FULL-STACK</text>
+
+  <!-- Ambient ring -->
+  <circle cx="200" cy="225" r="118" stroke="#19C2D8" stroke-opacity="0.22" stroke-dasharray="4 6"/>
+  <circle cx="200" cy="225" r="94" stroke="#C6FF24" stroke-opacity="0.18"/>
+
+  <!-- Geometric studio silhouette -->
+  <path d="M110 470 L128 362 C132 332 152 308 176 294 C166 279 162 258 162 236 C146 227 136 210 136 192 C136 178 143 166 152 158 C146 138 150 112 167 92 C186 68 220 62 246 77 C270 91 280 120 276 150 C286 160 289 175 282 190 C276 202 263 208 250 210 C250 232 244 256 234 274 C258 292 278 320 286 360 L308 470 Z" fill="#07090B" stroke="url(#rimLight)" stroke-width="1.5"/>
+
+  <!-- Subtle code node accents -->
+  <circle cx="96" cy="148" r="3" fill="#C6FF24"/>
+  <circle cx="312" cy="178" r="3" fill="#19C2D8"/>
+  <path d="M96 148 L138 168" stroke="#C6FF24" stroke-opacity="0.3" stroke-width="1"/>
+  <path d="M312 178 L274 166" stroke="#19C2D8" stroke-opacity="0.3" stroke-width="1"/>
+
+  <!-- Bottom credential pill -->
+  <rect x="20" y="424" width="360" height="56" rx="10" fill="#0A0C0E" fill-opacity="0.92" stroke="#1F292D"/>
+  <text x="36" y="447" font-family="monospace" font-size="11" font-weight="700" fill="#C6FF24">BANDARU SANJAY</text>
+  <text x="36" y="466" font-family="monospace" font-size="10" fill="#A0A09A">B.TECH AI &amp; ML · 9.50 CGPA · HYDERABAD</text>
+  <rect x="314" y="439" width="52" height="24" rx="12" fill="#19C2D8" fill-opacity="0.16" stroke="#19C2D8" stroke-opacity="0.5"/>
+  <text x="327" y="455" font-family="monospace" font-size="10" font-weight="700" fill="#19C2D8">2026</text>
+</svg>

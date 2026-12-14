@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <radialGradient id="g1" cx="18%" cy="82%" r="75%">
+      <stop offset="0%" stop-color="#19C2D8" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#080808" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="88%" cy="18%" r="65%">
+      <stop offset="0%" stop-color="#C6FF24" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#080808" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="#0A0A0A"/>
+  <rect width="800" height="500" fill="url(#g1)"/>
+  <rect width="800" height="500" fill="url(#g2)"/>
+
+  <rect x="44" y="38" width="712" height="424" rx="14" fill="#111111" stroke="#242424" stroke-width="2"/>
+  <rect x="44" y="38" width="712" height="40" rx="14" fill="#161616"/>
+  <rect x="44" y="64" width="712" height="14" fill="#161616"/>
+  <circle cx="70" cy="58" r="5" fill="#C6FF24"/>
+  <circle cx="88" cy="58" r="5" fill="#19C2D8"/>
+  <circle cx="106" cy="58" r="5" fill="#FDB92E"/>
+  <text x="132" y="62" font-family="monospace" font-size="11" fill="#8A8A85">INFOSYS SPRINGBOARD // AGENTIC AI DEBATE COACH</text>
+
+  <!-- Agent workflow nodes -->
+  <rect x="74" y="104" width="196" height="96" rx="10" fill="#151515" stroke="#19C2D8" stroke-opacity="0.5"/>
+  <text x="92" y="130" font-family="monospace" font-size="10" fill="#19C2D8">AGENT_01 · PROPONENT</text>
+  <rect x="92" y="146" width="150" height="8" rx="4" fill="#F2F2EE" fill-opacity="0.8"/>
+  <rect x="92" y="164" width="118" height="8" rx="4" fill="#2A2A2A"/>
+  <rect x="92" y="180" width="84" height="6" rx="3" fill="#19C2D8" fill-opacity="0.5"/>
+
+  <path d="M270 152 L302 152" stroke="#C6FF24" stroke-width="2" stroke-dasharray="4 3"/>
+
+  <rect x="302" y="104" width="196" height="96" rx="10" fill="#151515" stroke="#C6FF24" stroke-opacity="0.6"/>
+  <text x="320" y="130" font-family="monospace" font-size="10" fill="#C6FF24">AGENT_02 · CRITIC</text>
+  <rect x="320" y="146" width="150" height="8" rx="4" fill="#F2F2EE" fill-opacity="0.8"/>
+  <rect x="320" y="164" width="132" height="8" rx="4" fill="#2A2A2A"/>
+  <rect x="320" y="180" width="96" height="6" rx="3" fill="#C6FF24" fill-opacity="0.5"/>
+
+  <path d="M498 152 L530 152" stroke="#FDB92E" stroke-width="2" stroke-dasharray="4 3"/>
+
+  <rect x="530" y="104" width="196" height="96" rx="10" fill="#151515" stroke="#FDB92E" stroke-opacity="0.5"/>
+  <text x="548" y="130" font-family="monospace" font-size="10" fill="#FDB92E">COACH · REAL-TIME</text>
+  <rect x="548" y="146" width="144" height="8" rx="4" fill="#F2F2EE" fill-opacity="0.8"/>
+  <rect x="548" y="164" width="110" height="8" rx="4" fill="#2A2A2A"/>
+  <rect x="548" y="180" width="128" height="6" rx="3" fill="#FDB92E" fill-opacity="0.5"/>
+
+  <!-- Feedback panel -->
+  <rect x="74" y="224" width="652" height="206" rx="10" fill="#141414" stroke="#252525"/>
+  <text x="98" y="258" font-family="monospace" font-size="12" font-weight="700" fill="#C6FF24">STRUCTURED DEBATE LOOP &amp; PROMPT CRITIQUE ENGINE</text>
+  <rect x="98" y="280" width="380" height="10" rx="5" fill="#282828"/>
+  <rect x="98" y="302" width="320" height="10" rx="5" fill="#222222"/>
+  <rect x="98" y="324" width="260" height="10" rx="5" fill="#1E1E1E"/>
+
+  <!-- Score bars -->
+  <text x="530" y="286" font-family="monospace" font-size="10" fill="#8A8A85">LOGIC SCORE</text>
+  <rect x="530" y="294" width="166" height="8" rx="4" fill="#222"/>
+  <rect x="530" y="294" width="142" height="8" rx="4" fill="#C6FF24"/>
+
+  <text x="530" y="326" font-family="monospace" font-size="10" fill="#8A8A85">REBUTTAL CLARITY</text>
+  <rect x="530" y="334" width="166" height="8" rx="4" fill="#222"/>
+  <rect x="530" y="334" width="126" height="8" rx="4" fill="#19C2D8"/>
+
+  <rect x="98" y="366" width="164" height="34" rx="17" fill="#C6FF24"/>
+  <text x="122" y="387" font-family="monospace" font-size="11" font-weight="700" fill="#080808">AGENTIC WORKFLOW</text>
+  <rect x="278" y="366" width="140" height="34" rx="17" fill="#161616" stroke="#2E2E2E"/>
+  <text x="303" y="387" font-family="monospace" font-size="11" fill="#19C2D8">JUN–AUG 2026</text>
+</svg>
